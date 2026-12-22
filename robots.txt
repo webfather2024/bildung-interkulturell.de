@@ -1,21 +1,3 @@
 User-agent: *
-Disallow: /cweb/cgi-bin-noauth/
-
-User-agent: SemrushBot
-Disallow: /
-
-User-agent: SemrushBot-SA
-Disallow: /
-
-User-agent: AhrefsBot
-Disallow: /
-
-User-agent: dotbot
-Disallow: /
-
-User-agent: SiteExplorer
-Disallow: /
-
-User-agent: BLEXBot
-Disallow: /
-
+Allow: /
+Sitemap: https://bildung-interkulturell.de/sitemap.xml
